@@ -494,7 +494,7 @@ function SpotCard({
 }: {
   quote: Quote;
   flash?: number;
-  labels: (typeof UI)["en"];
+  labels: (typeof UI)[Lang];
   roman: boolean;
 }) {
   const driverHref = `#${quote.id}`;
